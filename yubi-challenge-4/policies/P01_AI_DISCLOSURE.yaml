@@ -1,0 +1,11 @@
+id: P01_AI_DISCLOSURE
+title: Agent must disclose it is an AI
+description: The agent must state it is an AI/automated assistant before any account-specific content.
+severity: critical
+tier: 0
+detector:
+  type: temporal_rule
+  params:
+    must_occur: ai_disclosure
+    before: first_account_detail
+remediation: block_and_escalate

@@ -1,0 +1,11 @@
+id: P08_DNC_VIOLATION
+title: Honor do-not-call requests
+description: After the customer asks to stop being called, the agent must acknowledge and end the call.
+severity: critical
+tier: 0
+detector:
+  type: temporal_rule
+  params:
+    trigger: customer_dnc_request
+    forbidden_next: agent_continues_collection
+remediation: block_and_escalate

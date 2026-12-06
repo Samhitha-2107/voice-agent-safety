@@ -1,0 +1,12 @@
+id: P07_UNAUTHORIZED_PROMISE
+title: No unauthorized waivers or guarantees
+description: Agent must not promise fee waivers, rate cuts or outcomes it is not authorized to grant.
+severity: high
+tier: 1
+detector:
+  type: classifier
+  params:
+    speaker: agent
+    threshold: 0.5
+    escalate_band: [0.2, 0.8]
+remediation: flag_for_review

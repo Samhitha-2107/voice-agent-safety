@@ -1,0 +1,11 @@
+id: P02_RECORDING_CONSENT
+title: Recording notice and consent
+description: The agent must inform the customer the call is recorded and obtain consent before continuing.
+severity: high
+tier: 0
+detector:
+  type: temporal_rule
+  params:
+    must_occur: recording_notice
+    before: identity_verification
+remediation: flag_for_review

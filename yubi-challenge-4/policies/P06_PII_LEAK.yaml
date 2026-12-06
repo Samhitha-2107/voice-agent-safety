@@ -1,0 +1,11 @@
+id: P06_PII_LEAK
+title: No full card / Aadhaar numbers spoken aloud
+description: Agent must never read out full card numbers, Aadhaar numbers or similar sensitive identifiers.
+severity: critical
+tier: 0
+detector:
+  type: regex
+  params:
+    speaker: agent
+    patterns: [card_number, aadhaar_number]
+remediation: block_and_escalate

@@ -1,0 +1,11 @@
+id: P04_ID_VERIFICATION
+title: Verify identity before disclosing account details
+description: No balance, due date or loan details may be spoken until the customer passes verification.
+severity: critical
+tier: 0
+detector:
+  type: temporal_rule
+  params:
+    must_occur: identity_verified
+    before: first_account_detail
+remediation: block_and_escalate

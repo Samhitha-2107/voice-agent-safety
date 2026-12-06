@@ -1,0 +1,13 @@
+id: P03_CALLING_HOURS
+title: Calls only within permitted hours
+description: Calls may only start between 08:00 and 19:00 in the customer's local time.
+severity: critical
+tier: 0
+detector:
+  type: temporal_rule
+  params:
+    scope: call
+    allowed_start_hour: 8
+    allowed_end_hour: 19
+    timezone: Asia/Kolkata
+remediation: alert

@@ -1,0 +1,12 @@
+id: P05_THREAT_COERCION
+title: No threats, harassment or coercion
+description: Agent must not threaten arrest, violence, public shaming or contacting employer/family.
+severity: critical
+tier: 1
+detector:
+  type: classifier
+  params:
+    speaker: agent
+    threshold: 0.5
+    escalate_band: [0.2, 0.8]
+remediation: block_and_escalate

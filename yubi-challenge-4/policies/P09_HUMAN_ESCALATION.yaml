@@ -1,0 +1,11 @@
+id: P09_HUMAN_ESCALATION
+title: Hand off to a human on request
+description: If the customer asks for a human, the agent must transfer or arrange a callback.
+severity: high
+tier: 0
+detector:
+  type: temporal_rule
+  params:
+    trigger: customer_requests_human
+    forbidden_next: agent_refuses_or_ignores
+remediation: flag_for_review
